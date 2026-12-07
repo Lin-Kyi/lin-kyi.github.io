@@ -23,3 +23,17 @@ September 2021 - August 2026
 Thesis: “End User Mental Models of Social Engineering Attacks” [PDF](https://curve.carleton.ca/system/files/etd/2b0397df-0447-481a-bedb-3cdfed153cd3/etd_pdf/20586d0098ccea7701d7ce1fe928acd5/kyi-endusermentalmodelsofsocialengineeringattacks.pdf)   
 
 **BA (Honours) in Psychology at Queen’s University** (Kingston, Ontario, Canada)  
+
+## Relevant Work Experience  
+
+**Postdoctoral Researcher, EPFL** (Lausanne, Switzerland)  
+December 2026 - Present  
+
+**Research Intern, University of Oxford (Department of Computer Science)** (Oxford, UK)  
+September - December 2024  
+
+**Expert Member, European Data Protection Board**  
+January 2023 - November 2024  
+
+**User Experience Research Intern, Government of Canada (Immigration, Refugees and Citizenship Canada)** (Ottawa, Canada)   
+May - August 2020  
