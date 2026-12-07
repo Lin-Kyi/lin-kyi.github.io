@@ -26,14 +26,14 @@ Thesis: “End User Mental Models of Social Engineering Attacks” [PDF](https:/
 
 ## Relevant Work Experience  
 
-**Postdoctoral Researcher, EPFL** (Lausanne, Switzerland)  
+**_Postdoctoral Researcher_, EPFL** (Lausanne, Switzerland)  
 December 2026 - Present  
 
-**Research Intern, University of Oxford (Department of Computer Science)** (Oxford, UK)  
+**_Research Intern_, University of Oxford (Department of Computer Science)** (Oxford, UK)  
 September - December 2024  
 
-**Expert Member, European Data Protection Board**  
+**_Expert Member_, European Data Protection Board**  
 January 2023 - November 2024  
 
-**User Experience Research Intern, Government of Canada (Immigration, Refugees and Citizenship Canada)** (Ottawa, Canada)   
+**_User Experience Research Intern_, Government of Canada (Immigration, Refugees and Citizenship Canada)** (Ottawa, Canada)   
 May - August 2020  
