@@ -26,7 +26,7 @@ Jovan Powar, Emma Kallina, Anna Ida Hudig, Jatinder Singh, **Lin Kyi**, Heleen J
 * CSCW Poster Track 2025  
 
 ## Institutional Leadership
-2025 - Present: **Reviewer for the Institutional Ethics Review Board**, _MPI-SP_
+2025 - 2026: **Reviewer for the Institutional Ethics Review Board**, _MPI-SP_
 
 2022 - 2024: **Co-founder and co-organizer, Spark(l)ing Science** (a student-run bi-weekly series of casual research talks and discussions within MPI-SP)
 
