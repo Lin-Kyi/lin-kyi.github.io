@@ -35,5 +35,5 @@ September - December 2024
 **_Expert Member_, European Data Protection Board**  
 January 2023 - November 2024  
 
-**_User Experience Research Intern_, Government of Canada (Immigration, Refugees and Citizenship Canada)** (Ottawa, Canada)   
+**_User Experience Research Intern_, Government of Canada** (Ottawa, Canada)   
 May - August 2020  
