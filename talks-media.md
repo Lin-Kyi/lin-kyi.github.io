@@ -3,6 +3,9 @@ layout: default
 ---
 
 ## Invited Talks
+**TBD**  
+_University of Washington, Security Seminar (Host: Franziska Roesner)_, January 2027
+
 **"Ethical" AI Starts with Better Consent Foundations: Insights from the GDPR**   
 _University of Toronto, Faculty of Information (Hosts: Vera Khovanskaya and Eric Baumer),_ July 2026  
 
